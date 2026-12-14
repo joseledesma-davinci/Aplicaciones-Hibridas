@@ -1,0 +1,275 @@
+/* Compartido con AdminUsuarios — mismas clases base */
+
+.admin-lista-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.admin-lista-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 1rem;
+}
+
+.admin-lista-header h2 {
+  margin: 0;
+  color: #333;
+  font-size: 1.8rem;
+}
+
+/* Alertas */
+.adm-alert {
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.adm-alert-success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.adm-error {
+  color: #d9534f;
+  padding: 1rem;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.adm-cargando {
+  text-align: center;
+  padding: 2rem;
+  color: #666;
+}
+
+/* Estado vacío */
+.adm-empty-state {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: #f9f9f9;
+  border-radius: 12px;
+  border: 1px dashed #ddd;
+}
+
+.adm-empty-state p {
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Tabla */
+.adm-tabla-wrapper {
+  overflow-x: auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.adm-tabla {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  font-size: 0.95rem;
+}
+
+.adm-tabla thead {
+  background-color: #4a90e2;
+  color: white;
+}
+
+.adm-tabla thead th {
+  padding: 1rem 1.25rem;
+  text-align: left;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.adm-tabla tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.15s ease;
+}
+
+.adm-tabla tbody tr:last-child {
+  border-bottom: none;
+}
+
+.adm-tabla tbody tr:hover {
+  background-color: #f0f7ff;
+}
+
+.adm-tabla tbody td {
+  padding: 0.9rem 1.25rem;
+  color: #444;
+  vertical-align: middle;
+}
+
+/* Columna acciones */
+.adm-acciones-td {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+/* Botones */
+.btn {
+  padding: 0.65rem 1.25rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+  display: inline-block;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-primary {
+  background-color: #4a90e2;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #357abd;
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #5a6268;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+}
+
+.btn-sm {
+  font-size: 0.85rem;
+  padding: 0.4rem 0.9rem;
+}
+
+/* Badges de rol */
+.badge {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.badge-admin {
+  background-color: #f8d7da;
+  color: #842029;
+}
+
+.badge-refugio {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.badge-usuario {
+  background-color: #d1ecf1;
+  color: #0c5460;
+}
+
+.badge-default {
+  background-color: #e2e3e5;
+  color: #383d41;
+}
+
+/* Badges de estado (compartidos con mascotas) */
+.badge-disponible {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.badge-en-proceso {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.badge-adoptado {
+  background-color: #d1ecf1;
+  color: #0c5460;
+}
+
+/* Responsive: tabla → filas apiladas en móvil */
+@media (max-width: 600px) {
+  .admin-lista-container {
+    padding: 1rem;
+  }
+
+  .admin-lista-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .admin-lista-header button {
+    width: 100%;
+  }
+
+  .adm-tabla thead {
+    display: none;
+  }
+
+  .adm-tabla tbody tr {
+    display: block;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 0.75rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  }
+
+  .adm-tabla tbody td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0.25rem;
+    border-bottom: 1px solid #f0f0f0;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+
+  .adm-tabla tbody td:last-child {
+    border-bottom: none;
+  }
+
+  .adm-tabla tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #333;
+    min-width: 90px;
+  }
+
+  .adm-acciones-td {
+    justify-content: flex-end;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+}

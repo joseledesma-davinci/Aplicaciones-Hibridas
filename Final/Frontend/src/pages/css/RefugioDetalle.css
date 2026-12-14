@@ -1,0 +1,85 @@
+/* ── Página Detalle Refugio ── */
+
+.refugio-detalle-page {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.refugio-estado {
+  text-align: center;
+  color: #666;
+  margin-top: 3rem;
+}
+
+/* Botón "Volver" sin fondo — resetea el estilo por defecto del navegador */
+button.detalle-volver {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  margin-top: 1rem;
+  /* font: inherit; */
+}
+
+button.detalle-volver:hover {
+  background: none;
+}
+
+/* ── Card ── */
+.refugio-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.09);
+  padding: 2rem 2.5rem;
+}
+
+.refugio-nombre {
+  margin: 0 0 0.5rem;
+  color: #1b4332;
+  font-size: 1.75rem;
+}
+
+.refugio-divider {
+  border: none;
+  border-top: 1px solid #e8e8e8;
+  margin: 0.75rem 0 1.25rem;
+}
+
+/* ── Lista de datos ── */
+.refugio-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.refugio-lista li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 0.45rem;
+  font-size: 0.95rem;
+}
+
+.refugio-lista li span {
+  color: #777;
+  white-space: nowrap;
+  min-width: 80px;
+  flex-shrink: 0;
+}
+
+.refugio-lista li strong {
+  color: #222;
+  text-align: right;
+}
+
+/* ── Responsive ── */
+@media (max-width: 480px) {
+  .refugio-card {
+    padding: 1.25rem;
+  }
+}

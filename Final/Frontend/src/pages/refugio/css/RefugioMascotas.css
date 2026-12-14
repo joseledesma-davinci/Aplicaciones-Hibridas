@@ -1,0 +1,185 @@
+/* ── Contenedor ── */
+.ref-mascotas-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+/* ── Header ── */
+.ref-mascotas-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 1rem;
+}
+
+.ref-mascotas-header h2 {
+  margin: 0;
+  color: #1b4332;
+  font-size: 1.8rem;
+}
+
+/* ── Alertas ── */
+.ref-alert {
+  padding: 0.9rem 1.2rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.ref-alert-success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.ref-alert-error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* ── Estado vacío ── */
+.ref-empty {
+  text-align: center;
+  padding: 3rem;
+  background: #f9f9f9;
+  border-radius: 12px;
+  border: 1px dashed #ccc;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* ── Tabla ── */
+.ref-tabla-wrapper {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.ref-tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.ref-tabla thead {
+  background-color: #2d6a4f;
+  color: white;
+}
+
+.ref-tabla thead th {
+  padding: 0.9rem 1.2rem;
+  text-align: left;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.ref-tabla tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: background 0.15s;
+}
+
+.ref-tabla tbody tr:last-child {
+  border-bottom: none;
+}
+
+.ref-tabla tbody tr:hover {
+  background-color: #f4f9f6;
+}
+
+.ref-tabla td {
+  padding: 0.85rem 1.2rem;
+  vertical-align: middle;
+  color: #333;
+}
+
+/* ── Badges ── */
+.badge {
+  display: inline-block;
+  padding: 0.3rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.badge-disponible { background-color: #d4edda; color: #155724; }
+.badge-en-proceso  { background-color: #fff3cd; color: #856404; }
+.badge-adoptado    { background-color: #d1ecf1; color: #0c5460; }
+.badge-default     { background-color: #e2e3e5; color: #383d41; }
+
+/* ── Acciones dentro de la tabla ── */
+.ref-acciones {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+/* ── Botones ── */
+.btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  display: inline-block;
+}
+
+.btn:hover  { transform: translateY(-1px); }
+.btn:active { transform: translateY(0); }
+
+.btn-nueva {
+  background-color: #2d6a4f;
+  color: white;
+  padding: 0.65rem 1.3rem;
+  font-size: 0.95rem;
+}
+
+.btn-nueva:hover { background-color: #1b4332; }
+
+.btn-editar {
+  background-color: #4a90e2;
+  color: white;
+}
+
+.btn-editar:hover { background-color: #357abd; }
+
+.btn-eliminar {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-eliminar:hover { background-color: #c82333; }
+
+.btn-concretar {
+  background-color: #2d6a4f;
+  color: #fff;
+}
+.btn-concretar:hover { background-color: #1b4332; }
+
+.btn-rechazar {
+  background-color: #e67e22;
+  color: #fff;
+}
+.btn-rechazar:hover { background-color: #ca6f1e; }
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .ref-mascotas-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .btn-nueva { width: 100%; text-align: center; }
+
+  .ref-tabla thead th:nth-child(2) { display: none; }
+  .ref-tabla td:nth-child(2)       { display: none; }
+
+  .ref-acciones { flex-direction: column; }
+  .ref-acciones .btn { width: 100%; text-align: center; }
+}

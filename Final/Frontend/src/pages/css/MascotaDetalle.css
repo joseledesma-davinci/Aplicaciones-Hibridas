@@ -1,0 +1,214 @@
+/* ── Página Detalle Mascota ── */
+
+.detalle-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.detalle-estado {
+  text-align: center;
+  color: #666;
+  margin-top: 3rem;
+}
+
+/* ── Link volver ── */
+.detalle-volver {
+  display: inline-block;
+  margin-top: 1rem;
+  margin-bottom: 1.25rem;
+  color: #2d6a4f;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.detalle-volver:hover {
+  text-decoration: underline;
+}
+
+/* ── Card principal: foto + info lado a lado ── */
+.detalle-card {
+  display: flex;
+  gap: 2rem;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.09);
+  overflow: hidden;
+}
+
+/* ── Foto ── */
+.detalle-foto {
+  flex: 0 0 42%;
+}
+
+.detalle-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ── Info ── */
+.detalle-info {
+  flex: 1;
+  min-width: 280px;
+  padding: 1.75rem 1.75rem 1.75rem 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.detalle-info h2 {
+  margin: 0 0 1.25rem;
+  color: #1b4332;
+  font-size: 1.9rem;
+}
+
+/* ── Lista de datos ── */
+.detalle-lista {
+  list-style: none;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.detalle-lista li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 0.45rem;
+  font-size: 0.95rem;
+}
+
+.detalle-lista li span {
+  color: #777;
+  white-space: nowrap;
+  min-width: 80px;
+  flex-shrink: 0;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+.detalle-lista li strong {
+  color: #222;
+  text-align: right;
+}
+
+.detalle-lista li strong a {
+  color: #2d6a4f;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.detalle-lista li strong a:hover {
+  text-decoration: underline;
+}
+
+/* ── Badges de estado ── */
+.detalle-badge {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.detalle-badge--disponible {
+  background: #d4edda;
+  color: #155724;
+}
+
+.detalle-badge--en-proceso {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.detalle-badge--adoptado {
+  background: #cce5ff;
+  color: #004085;
+}
+
+/* ── Botón adoptar ── */
+.detalle-btn-adoptar {
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 0.65rem 1.4rem;
+  background: #2d6a4f;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.detalle-btn-adoptar:hover:not(:disabled) {
+  background: #1b4332;
+}
+
+.detalle-btn-adoptar:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* ── Aviso login ── */
+.detalle-login-aviso {
+  margin-top: auto;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.detalle-login-aviso a {
+  color: #2d6a4f;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.detalle-login-aviso a:hover {
+  text-decoration: underline;
+}
+
+/* ── Mensajes de feedback ── */
+.detalle-mensaje {
+  margin-top: 0.75rem;
+  padding: 0.65rem 1rem;
+  border-radius: 8px;
+  font-size: 0.93rem;
+  font-weight: 500;
+}
+
+.detalle-mensaje--ok {
+  background: #d4edda;
+  color: #155724;
+}
+
+.detalle-mensaje--error {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* ── Responsive ── */
+@media (max-width: 680px) {
+  .detalle-card {
+    flex-direction: column;
+  }
+
+  .detalle-foto {
+    flex: none;
+    height: 240px;
+  }
+
+  .detalle-info {
+    padding: 1.25rem;
+  }
+
+  .detalle-btn-adoptar {
+    width: 100%;
+    text-align: center;
+  }
+}
