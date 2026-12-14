@@ -16,7 +16,7 @@ app.use( express.json());
 app.use('/uploads', express.static('uploads'));
 app.use(  express.static('public')  );
 
-const port = process.env.PORT;
+const port = process.env.PORT || 3000;
 connectDB();
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
